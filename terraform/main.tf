@@ -22,7 +22,7 @@ resource "google_sql_database_instance" "db" {
   region              = var.region
   database_version    = "SQLSERVER_2022_EXPRESS"
   root_password       = var.db_root_password
-  deletion_protection = false # set true for production
+  deletion_protection = true # set true for production
 
   settings {
     edition           = "ENTERPRISE" # Cloud SQL edition, not the SQL Server edition
