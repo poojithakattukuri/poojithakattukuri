@@ -29,7 +29,7 @@ resource "google_sql_database_instance" "db" {
     tier              = "db-custom-1-3840"
     availability_type = "ZONAL"
     disk_size         = 20
-
+    deletion_protection_enabled = true    # GCP level
     backup_configuration {
       enabled    = true
       start_time = "20:00" # UTC
